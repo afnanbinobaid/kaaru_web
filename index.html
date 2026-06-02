@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaarupushpo | Everlasting Handmade Fuzzy Wire Floral Gifts</title>
+    <!-- Google Fonts: Fraunces (Headings) & DM Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="container announcement-content">
+            <span class="sparkle-icon">✨</span>
+            <span>Free premium wrapping on all orders over $75 | Artisanal custom bouquets that live forever</span>
+            <span class="sparkle-icon">✨</span>
+        </div>
+    </div>
+
+    <!-- Header / Sticky Navigation -->
+    <header class="glassmorphic">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-text">Kaarupushpo</span>
+                <span class="logo-sub">The Everlasting Bouquet</span>
+            </a>
+            
+            <nav class="desktop-nav">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#showcase" class="nav-link">Showcase</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#care" class="nav-link">Care Guide</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="cart-toggle" class="cart-btn" aria-label="Open Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cart-icon"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span id="cart-badge" class="badge">0</span>
+                </button>
+                <button id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Toggle Navigation">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div id="mobile-nav-panel" class="mobile-nav-panel">
+        <div class="mobile-nav-header">
+            <span class="logo-text">Kaarupushpo</span>
+            <button id="mobile-nav-close" class="close-btn">&times;</button>
+        </div>
+        <nav class="mobile-links">
+            <a href="#hero" class="mobile-link">Home</a>
+            <a href="#showcase" class="mobile-link">Showcase</a>
+            <a href="#reviews" class="mobile-link">Reviews</a>
+            <a href="#care" class="mobile-link">Care Guide</a>
+            <a href="#faq" class="mobile-link">FAQ</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section with Background Video -->
+    <section id="hero" class="hero-section" style="position: relative; display: flex; align-items: center; justify-content: center; min-height: 85vh; padding: 120px 20px; overflow: hidden;">
+        <!-- Background Video element -->
+        <video autoplay loop muted playsinline style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1;" id="hero-bg-video">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-beautiful-white-and-pink-flowers-40291-large.mp4" type="video/mp4">
+        </video>
+        <!-- Overlaid translucent screen to guarantee premium content contrast -->
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(253, 251, 247, 0.45); backdrop-filter: blur(1px); z-index: 2;"></div>
+        
+        <div class="container" style="position: relative; z-index: 3; max-width: 850px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px;">
+            <div class="badge-accent" style="display: inline-block;">✨ 100% HAND-WEAVED MULTI-STEM FLOWERS</div>
+            <h1 style="font-family: var(--font-serif); font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.2; font-weight: 700; color: var(--neutral-dark); margin: 0;">
+                Handmade Fuzzy Wire Bouquets That <span class="accent-text" style="color: var(--primary-brand); font-style: italic;">Never Fade</span>
+            </h1>
+            <p style="font-size: clamp(1rem, 2vw, 1.2rem); line-height: 1.7; color: #444; max-width: 700px; margin: 0;">
+                Delicately sculpted by local artisans using premium, high-density velvet chenille. Kaarupushpo crafts plush, bendable, and fully customized floral gifts designed to radiate cozy warmth forever.
+            </p>
+            
+            <div class="hero-actions" style="display: flex; gap: 16px; justify-content: center; width: auto; margin-top: 8px;">
+                <a href="#showcase" class="btn btn-primary" style="padding: 15px 40px;">Shop the Collection</a>
+                <a href="#story" class="btn btn-outline" style="padding: 15px 40px; border-color: var(--primary-brand); color: var(--primary-brand);">Our Craftsmanship</a>
+            </div>
+            
+            <div class="hero-benefits" style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; margin-top: 16px;">
+                <div class="benefit-item" style="display: flex; align-items: center; gap: 8px; font-weight: 500; font-size: 0.9rem; color: #555;">
+                    <span class="benefit-icon">🌸</span>
+                    <span>Cozy Velvet Texture</span>
+                </div>
+                <div class="benefit-item" style="display: flex; align-items: center; gap: 8px; font-weight: 500; font-size: 0.9rem; color: #555;">
+                    <span class="benefit-icon">🌿</span>
+                    <span>Fully Moldable Stems</span>
+                </div>
+                <div class="benefit-item" style="display: flex; align-items: center; gap: 8px; font-weight: 500; font-size: 0.9rem; color: #555;">
+                    <span class="benefit-icon">♾️</span>
+                    <span>Everlasting Sentiment</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase Gallery -->
+    <section id="showcase" class="showcase-section">
+        <div class="container">
+            <div class="section-header text-center max-w-lg">
+                <span class="section-subtitle">Curated Bundles</span>
+                <h2>Discover Your Everlasting Floral Gift</h2>
+                <p>Browse our hand-twisted collections. Each bouquet is individually packaged inside heavy archival wrapping paper to guarantee safe, perfect arrival.</p>
+            </div>
+
+            <!-- Filter Categories Row -->
+            <div class="filter-wrapper">
+                <button class="filter-btn active" data-category="All">All Items</button>
+                <button class="filter-btn" data-category="Bouquets">Handheld Bouquets</button>
+                <button class="filter-btn" data-category="Potted Plants">Potted Plants</button>
+                <button class="filter-btn" data-category="Single Stems">Single Stems</button>
+            </div>
+
+            <!-- Products Showcase Grid -->
+            <div id="product-grid" class="product-grid">
+                <!-- Dynamically Populated by app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Drift Section -->
+    <section id="reviews" class="reviews-section bg-primary" style="padding: 6rem 0; overflow: hidden; border-top: 1px solid rgba(212, 112, 162, 0.1);">
+        <div class="container">
+            <div class="section-title text-center" style="text-align: center; margin-bottom: 4rem;">
+                <span class="section-subtitle">Whispers of our Collectors</span>
+                <h2 style="font-family: var(--font-serif); font-size: clamp(1.8rem, 4vw, 2.5rem); color: var(--neutral-dark);">Handcrafted Impressions</h2>
+                <p style="max-width: 600px; margin: 0.5rem auto 0; color: #555; font-size: 0.9rem;">Read notes from collectors who have welcomed our everlasting wool-woven loops and poseable copper stems into their living rooms.</p>
+            </div>
+            
+            <!-- Drifting Carousel Row Wrapper -->
+            <div class="marquee-scroller-container" style="position: relative; width: 100%; white-space: nowrap; overflow: hidden; padding: 1.5rem 0; background-color: rgba(242, 235, 239, 0.25); border-top: 1px solid rgba(212, 112, 162, 0.1); border-bottom: 1px solid rgba(212, 112, 162, 0.1);">
+                <div class="animate-marquee-left" id="html-reviews-marquee" style="display: flex; gap: 1.5rem;">
+                    <!-- Will be dynamically populated and doubled by app.js -->
+                </div>
+            </div>
+
+            <!-- Review Action Form Trigger & Panel -->
+            <div class="review-action-section text-center" style="max-width: 500px; margin: 3rem auto 0; text-align: center;">
+                <button id="add-review-btn-html" class="btn btn-primary" style="display: inline-block;">Leave An Impression</button>
+                
+                <div id="html-review-form-panel" class="hidden" style="text-align: left; margin-top: 2rem; background: #FDFBF7; padding: 2rem; border-radius: 1.5rem; border: 1px solid rgba(212, 112, 162, 0.15); box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #F2EBEF; padding-bottom: 0.75rem; margin-bottom: 1rem;">
+                        <h4 style="margin: 0; font-family: var(--font-serif); color: #2C2A29;">Share Your Review</h4>
+                        <button id="close-review-form-html" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: #999;">✕</button>
+                    </div>
+                    
+                    <form id="submit-review-form-html" style="display: flex; flex-direction: column; gap: 1rem; font-size: 0.8rem;">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div>
+                                <label style="font-weight: 600; color: #555; display: block; margin-bottom: 0.25rem;">Your Name</label>
+                                <input type="text" id="html-rev-name" required placeholder="e.g. Adiba S." style="width: 100%; padding: 0.5rem 0.75rem; border: 1px solid #eee; border-radius: 0.5rem;">
+                            </div>
+                            <div>
+                                <label style="font-weight: 600; color: #555; display: block; margin-bottom: 0.25rem;">Your Location</label>
+                                <input type="text" id="html-rev-loc" required placeholder="e.g. Dhaka, BD" style="width: 100%; padding: 0.5rem 0.75rem; border: 1px solid #eee; border-radius: 0.5rem;">
+                            </div>
+                        </div>
+                        
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div>
+                                <label style="font-weight: 600; color: #555; display: block; margin-bottom: 0.25rem;">Flower Purchased</label>
+                                <select id="html-rev-prod" style="width: 100%; padding: 0.5rem 0.75rem; border: 1px solid #eee; border-radius: 0.5rem; background: white;">
+                                    <option value="Lavender Dream">The Lavender Dream</option>
+                                    <option value="Classic Tulip Trio">Classic Tulip Trio</option>
+                                    <option value="Potted Lavender Mini">Potted Lavender Mini</option>
+                                    <option value="Everlasting Crimson Rose">Everlasting Crimson Rose</option>
+                                    <option value="Custom Bouquet">Custom Bouquet</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label style="font-weight: 600; color: #555; display: block; margin-bottom: 0.25rem;">Rating Stars</label>
+                                <select id="html-rev-rating" style="width: 100%; padding: 0.5rem 0.75rem; border: 1px solid #eee; border-radius: 0.5rem; background: white;">
+                                    <option value="5">⭐⭐⭐⭐⭐ (5/5)</option>
+                                    <option value="4">⭐⭐⭐⭐ (4/5)</option>
+                                    <option value="3">⭐⭐⭐ (3/5)</option>
+                                    <option value="2">⭐⭐ (2/5)</option>
+                                    <option value="1">⭐ (1/5)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div>
+                          <label style="font-weight: 600; color: #555; display: block; margin-bottom: 0.25rem;">Your Impression</label>
+                          <textarea id="html-rev-comm" required rows="3" placeholder="Tell us about the texture, wire frame, plush thickness..." style="width: 100%; padding: 0.5rem 0.75rem; border: 1px solid #eee; border-radius: 0.5rem; font-family: sans-serif; resize: none;"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Post Review</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Care Instructions & Interactive FAQ -->
+    <section id="care" class="care-section bg-secondary">
+        <div class="container care-container">
+            <!-- Left Side: Custom Care Protocol -->
+            <div class="care-info-box">
+                <span class="section-subtitle">Preservation Principles</span>
+                <h2>Botanical Care Protocol</h2>
+                <p>While standard greenhouse plants call for tedious dynamic lighting and moisture tracking, Kaarupushpo fuzzy blooms call for minimal, easy upkeep. Learn how to maintain the velvety sheen forever.</p>
+                
+                <div class="care-steps-list">
+                    <div class="care-step">
+                        <div class="step-num">01</div>
+                        <div class="step-details">
+                            <h4>Keeping Them Clean</h4>
+                            <p>To clean surface debris, <span class="text-highlight">gently wipe</span> the velvet fibers with a soft, completely dry microfiber towel, or <span class="text-highlight">lightly brush</span> off accumulate gaps with a clean cosmetic brush or soft-bristled utility paint tool. (Always avoid utilizing any water or liquid spray cleansers).</p>
+                        </div>
+                    </div>
+                    <div class="care-step">
+                        <div class="step-num">02</div>
+                        <div class="step-details">
+                            <h4>Sunlight and Dampness</h4>
+                            <p>Display your wire blossoms in dry, indoor environments. Avoiding heavy, sustained moisture levels (like showers or bath units) protects the invisible iron skeletal wire against damp reaction, and guards the velvety plush threads from pigment bleed.</p>
+                        </div>
+                    </div>
+                    <div class="care-step">
+                        <div class="step-num">03</div>
+                        <div class="step-details">
+                            <h4>Active Reshaping</h4>
+                            <p>Your stems are completely moldable! Feel free to adjust leaf bends, pose core twigs, or mold individual petals by hand to fit the proportions of your specific favorite ceramic vase perfectly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: FAQ Accordion -->
+            <div id="faq" class="faq-container">
+                <span class="section-subtitle">Common Queries</span>
+                <h2>Questions & Answers</h2>
+                
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Are these custom stems moldable?</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Yes, absolutely! Each floral stem is reinforced with an inner metal wire that is highly pliable. You can confidently flex, curve, twist, or prune the stalks to fit perfectly in whichever vessel or vase you prefer.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>How do I keep them fresh-looking?</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>To keep your fuzzy flowers in pristine form, occasionally wrap a dry microcloth to gently wipe off collection areas, or lightly brush between the petals using a clean, soft craft paintbrush. Remember, never apply powder, water, or soap solutions directly to the fibers.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Can I order custom commission colors?</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>We love creating bespoke, personalized creations! For bridal setups, wedding packages, special anniversaries, or unique color requests, contact our design team dynamically at hello@kaarupushpo.com.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Do the chenille wire fibers shed?</span>
+                            <span class="accordion-icon">+</span>
+                        </button>
+                        <div class="accordion-content">
+                            <p>No, we construct our flower gifts using an industrial-grade high-twist wire core wrapped with long-staple custom dense yarns to stop visual shedding completely, ensuring long-lasting and crisp velvet silhouettes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Side-Drawer Cart Overlay -->
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="drawer-header">
+            <h3>Your Floral Bag</h3>
+            <button id="cart-close" class="close-btn">&times;</button>
+        </div>
+
+        <div id="cart-empty-state" class="drawer-body empty-state">
+            <div class="empty-icon">🎒</div>
+            <h4>Your bag is currently empty</h4>
+            <p>Ready to spread warmth? Fill your bag with our lovely hand-twisted fuzzy flowers!</p>
+            <button id="shop-now-btn" class="btn btn-primary">Browse Bouquets</button>
+        </div>
+
+        <div id="cart-filled-state" class="drawer-body filled-state hidden">
+            <div id="cart-items-container" class="cart-items-container">
+                <!-- Dynamically Populated by app.js -->
+            </div>
+            
+            <div class="drawer-summary border-top">
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <span id="subtotal-amount" class="bold">$0.00</span>
+                </div>
+                <div class="summary-line">
+                    <span>Hand & Silk Premium Wrap</span>
+                    <span class="accent-font bold uppercase text-xs">Complimentary</span>
+                </div>
+                <div class="summary-line">
+                    <span>Shipping Fee</span>
+                    <span id="shipping-rate-text">Calculated next</span>
+                </div>
+                <div class="summary-line border-top pt-2 mt-2 bold">
+                    <span>Estimated Total</span>
+                    <span id="total-amount" class="text-highlight">$0.00</span>
+                </div>
+                
+                <button id="checkout-btn" class="btn btn-primary w-full mt-4" style="background-color: #25D366; border-color: #25D366;">Order on WhatsApp</button>
+                <p class="drawer-guarantee text-center text-xs mt-2">✨ Free custom gift wrapping and personalized greeting tag included!</p>
+            </div>
+        </div>
+    </div>
+    <div id="cart-backdrop" class="cart-backdrop"></div>
+
+    <!-- Email Circle / Footer Section -->
+    <footer id="footer" class="footer-section">
+        <div class="container footer-top">
+            <div class="footer-brand m-b-md">
+                <span class="logo-text text-white">Kaarupushpo</span>
+                <span class="logo-sub">The Boutique Everlasting Bouquet</span>
+                <p>Meticulously handcrafting luxurious, everlasting velvet wire floral art with cozy aesthetic integrity. No browning, no moisture requirements—just durable feelings woven by our master makers.</p>
+                <div class="social-links">
+                    <a href="#instagram" class="social-circle">IG</a>
+                    <a href="#pinterest" class="social-circle">PT</a>
+                    <a href="#youtube" class="social-circle">YT</a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-heading">The Collection</h4>
+                <a href="#showcase" class="footer-link">Boutique Bouquets</a>
+                <a href="#showcase" class="footer-link">Potted Plant Miniature</a>
+                <a href="#showcase" class="footer-link">Curated Custom Combinations</a>
+                <a href="#care" class="footer-link">Luster Care Manual</a>
+            </div>
+
+            <div id="newsletter" class="footer-newsletter">
+                <h4 class="footer-heading font-serif">Join the Kaarupushpo Circle</h4>
+                <p>Register with your email to access premium seasonal releases, limited-run visual floral drafts, and bespoke curation ideas.</p>
+                
+                <form id="subscribe-form" class="subscribe-form">
+                    <input type="email" id="subscriber-email" class="email-input" placeholder="Your aesthetic email address" required>
+                    <button type="submit" class="subscribe-submit">Join</button>
+                </form>
+                
+                <div id="subscribe-success" class="subscribe-success hidden">
+                    <span class="check-icon">✓</span> Welcome to the Kaarupushpo Circle! Receive 10% off your physical commission order in your email.
+                </div>
+                
+                <div class="footer-contact-info">
+                    <span>Commission Support: <a href="mailto:hello@kaarupushpo.com">hello@kaarupushpo.com</a></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Kaarupushpo Studio. Handcrafted everlasting products. All rights reserved.</p>
+            <div class="footer-policies">
+                <a href="#privacy">Privacy Principles</a>
+                <a href="#terms">Wrapping Ethics</a>
+                <a href="#shipping">Damage-free Guarantee</a>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Active Inline Floating Toast Notification -->
+    <div id="toast" class="toast-popup">
+        <span class="toast-ping"></span>
+        <span id="toast-text" class="toast-message">Item placed safely in your bag!</span>
+    </div>
+
+    <!-- Main JS Application Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
